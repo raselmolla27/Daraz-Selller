@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #ffffff, #ffffff);
+}
+
+.container {
+    width: 420px;
+    margin: 100px auto;
+    background: rgb(236, 136, 54);
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #6a11cb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.btn {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+.signup-btn {
+    background: #28a745;
+}
+
+.login-btn {
+    background: #007bff;
+}
+
+.btn:hover, button:hover {
+    opacity: 0.9;
+}
+
+a {
+    text-decoration: none;
+}
+
+.dashboard {
+    width: 420px;
+    margin: 100px auto;
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+}
